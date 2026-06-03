@@ -7,7 +7,7 @@ interface Env {
 	NANSWAP_PAY_KEY?: string;
 }
 
-const BASE_URL = "https://nanswap.com/pay";
+const BASE_URL = "https://api.nanswap.com/pay";
 
 export class MyMCP extends McpAgent {
 	server = new McpServer({
